@@ -1,5 +1,5 @@
-- Einkaufen gehen
-- Übungsblatt Statistik abgeben
-- Wohnung aufräumen
-- Git-Übung vorbereiten
-- Präsentation für Montag üben
+- [hoch]    Übungsblatt Statistik abgeben
+- [hoch]    Präsentation für Montag üben
+- [mittel]  Git-Übung vorbereiten
+- [mittel]  Einkaufen gehen
+- [niedrig] Wohnung aufräumen
