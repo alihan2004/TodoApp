@@ -1,3 +1,5 @@
 - Einkaufen gehen
 - Übungsblatt Statistik abgeben
 - Wohnung aufräumen
+- Git-Übung vorbereiten
+- Präsentation für Montag üben
