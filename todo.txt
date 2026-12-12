@@ -4,3 +4,4 @@
 - [mittel]  Einkaufen gehen
 - [niedrig] Wohnung aufräumen
 - [mittel]  Neue Funktion: Fälligkeitsdatum (in Arbeit)
+- [mittel]  Wochenplanung machen
