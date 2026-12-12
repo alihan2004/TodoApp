@@ -1,1 +1,2 @@
 Kategorien: Uni, Privat, Arbeit
+Uni: Statistik, Präsentation, Git-Übung
