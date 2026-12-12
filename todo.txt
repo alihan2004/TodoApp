@@ -3,4 +3,3 @@
 - [mittel]  Git-Übung vorbereiten
 - [mittel]  Einkaufen gehen
 - [niedrig] Wohnung aufräumen
-- [hoch]    FEHLER: Diese Aufgabe gehört hier nicht hin!!!
