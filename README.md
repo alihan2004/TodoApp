@@ -115,3 +115,4 @@ Sie sind eine Anfrage, einen Branch in einen anderen (meist `main`) zu integrier
 
 **Warum sollte der Hauptbranch möglichst stabil bleiben?**
 `main` ist die Basis für alle neuen Branches und meist die Version, die ausgeliefert wird. Ist er kaputt, sind alle Entwickler und das Release betroffen. Deshalb kommen nur getestete und reviewte Änderungen über Pull Requests hinein.
+- [niedrig] Pflanzen gießen
